@@ -40,7 +40,7 @@ Saya mengembangkan KusumaVision NMS agar tim bisa memeriksa alarm, menelusuri ON
 
 **Jaringan**
 
-![MikroTik](https://img.shields.io/badge/MikroTik-334155?style=for-the-badge&logo=mikrotik&logoColor=white) ![Huawei](https://img.shields.io/badge/Huawei-C8102E?style=for-the-badge&logo=huawei&logoColor=white) ![GPON](https://img.shields.io/badge/%F0%9F%94%80%20GPON-036987?style=for-the-badge) ![EPON](https://img.shields.io/badge/%F0%9F%94%80%20EPON-08786C?style=for-the-badge) ![SNMP](https://img.shields.io/badge/%F0%9F%93%8A%20SNMP-34519B?style=for-the-badge) ![FreeRADIUS](https://img.shields.io/badge/%F0%9F%94%90%20FreeRADIUS-65429A?style=for-the-badge)
+![MikroTik](https://img.shields.io/badge/MikroTik-334155?style=for-the-badge&logo=mikrotik&logoColor=white) ![Huawei](https://img.shields.io/badge/Huawei-C8102E?style=for-the-badge&logo=huawei&logoColor=white) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-E96209?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 **Aplikasi**
 
