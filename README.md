@@ -17,10 +17,7 @@ Saat beberapa pelanggan terputus bersamaan, pertanyaan pertama saya biasanya sam
 Saya mengembangkan KusumaVision NMS agar tim bisa memeriksa alarm, menelusuri ONU hingga ke port OLT, dan melihat lokasi pelanggan di peta dalam satu aplikasi.
 
 <a href="https://github.com/Masamune21-dev/KusumaVisionNMS">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Masamune21-dev/KusumaVisionNMS/main/public/img/dashboard.webp">
-    <img src="https://raw.githubusercontent.com/Masamune21-dev/KusumaVisionNMS/main/public/img/dashboard-light.webp" width="100%" alt="Dasbor pemantauan jaringan FTTH KusumaVision NMS">
-  </picture>
+  <img src="assets/kusumanet-nms.webp" width="100%" alt="Ilustrasi dashboard Kusumanet NMS dengan data demo">
 </a>
 
 <div align="center">
