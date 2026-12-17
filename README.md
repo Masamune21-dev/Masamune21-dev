@@ -1,23 +1,46 @@
-# Halo, saya Munir 👋
+<div align="center">
 
-**Operasional jaringan ISP · Pengembangan aplikasi web · Indonesia**
+# Munir
 
-Saya mengelola jaringan fiber dan membuat alat bantu untuk tim NOC. Banyak ide proyek saya berawal dari pertanyaan saat ada laporan gangguan. Sinyal mulai turun sejak kapan? Pelanggan yang terdampak terhubung ke port mana? Apakah mereka melewati uplink yang sama?
+**Network Engineer & Web Developer** · Indonesia 🇮🇩
 
-## Dari ONU pelanggan sampai ke uplink
+Saya mengelola jaringan fiber dan membangun aplikasi untuk tim NOC dan teknisi lapangan.
 
-| Proyek | Kegunaan di lapangan |
-| :--- | :--- |
-| **[PONLoka](https://github.com/Masamune21-dev/PONLoka)** | Cari ONU lewat nomor seri, lalu cocokkan riwayat sinyal dengan alarm LOS di ZTE C300 dan C320. |
-| **[NetPulse MultiOptical](https://github.com/Masamune21-dev/netpulse-multioptical)** | Pantau daya optik SFP dan status antarmuka lewat web atau Android. |
-| **[NetTopo](https://github.com/Masamune21-dev/nettopo)** | Gambar koneksi antarperangkat hingga ke masing-masing port agar jalur jaringan mudah ditelusuri. |
+[**KusumaVision NMS**](https://github.com/Masamune21-dev/KusumaVisionNMS)　/　[NetTopo](https://github.com/Masamune21-dev/nettopo)　/　[NetPulse](https://github.com/Masamune21-dev/netpulse-multioptical)　/　[PONLoka](https://github.com/Masamune21-dev/PONLoka)
 
-## Yang saya pakai sehari-hari
+</div>
 
-- **Jaringan** · MikroTik RouterOS, Huawei, ZTE, GPON, EPON, PPPoE
-- **Monitoring dan otomasi** · SNMP, TR-069, GenieACS, FreeRADIUS
-- **Aplikasi dan server** · PHP, Laravel, MySQL, Linux, Nginx, Proxmox VE
+## KusumaVision NMS
 
----
+Saat beberapa pelanggan terputus bersamaan, pertanyaan pertama saya biasanya sama. **Apakah mereka terhubung ke port PON yang sama?**
 
-Punya kasus menarik di jaringanmu? Buka *issue* di proyek terkait. Sertakan model perangkat, versi firmware, dan gejalanya. Samarkan data pelanggan dan kredensial sebelum membagikan log.
+Saya mengembangkan KusumaVision NMS agar tim bisa memeriksa alarm, menelusuri ONU hingga ke port OLT, dan melihat lokasi pelanggan di peta dalam satu aplikasi.
+
+<a href="https://github.com/Masamune21-dev/KusumaVisionNMS">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Masamune21-dev/KusumaVisionNMS/main/public/img/dashboard.webp">
+    <img src="https://raw.githubusercontent.com/Masamune21-dev/KusumaVisionNMS/main/public/img/dashboard-light.webp" width="100%" alt="Dasbor pemantauan jaringan FTTH KusumaVision NMS">
+  </picture>
+</a>
+
+<div align="center">
+
+**ZTE · C-Data · HiOSO** &nbsp; | &nbsp; Monitoring & provisioning ONU · Alarm Telegram & Android
+
+[**Jelajahi proyek →**](https://github.com/Masamune21-dev/KusumaVisionNMS) &nbsp; · &nbsp; [Galeri tampilan](https://github.com/Masamune21-dev/KusumaVisionNMS#screenshots) &nbsp; · &nbsp; [Diskusikan kendala](https://github.com/Masamune21-dev/KusumaVisionNMS/issues)
+
+</div>
+
+## Proyek jaringan lainnya
+
+| Proyek | Kapan saya memakainya |
+| --- | --- |
+| [**NetTopo**](https://github.com/Masamune21-dev/nettopo) | Saat mendokumentasikan jalur uplink hingga ke port di kedua sisi. |
+| [**NetPulse MultiOptical**](https://github.com/Masamune21-dev/netpulse-multioptical) | Saat memantau perubahan daya optik SFP dan status antarmuka. |
+| [**PONLoka**](https://github.com/Masamune21-dev/PONLoka) | Saat mencocokkan riwayat sinyal ONU dengan alarm LOS di ZTE C300 dan C320. |
+
+## Teknologi yang saya gunakan
+
+**Jaringan**　`MikroTik` `Huawei` `GPON` `EPON` `SNMP` `FreeRADIUS`  
+**Aplikasi**　`Laravel` `Vue.js` `PostgreSQL` `Flutter`  
+**Server**　`Linux` `Proxmox VE` `Nginx`
